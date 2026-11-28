@@ -104,7 +104,7 @@ flowchart TB
 | **Siphon-Zone-App** | React Native, Expo, Tamagui, TanStack Query | Cross-platform iOS/Android client |
 | **Siphon-Zone-Gateway** | Node.js, Express, JWT | Edge API gateway - auth, rate limiting, request routing |
 | **Siphon-Zone-Manga-Backend** | NestJS, TypeScript | Manga catalog, search, reader, bookmarks & history |
-| **Siphon-Zone-Anime-Backend** | Spring Boot, Java 21 | Anime catalog & live-TV channel API |
+| **Siphon-Zone-Anime-Backend** | Spring Boot, Java 21 | Anime catalog, episode streaming (multi-provider resolver + HLS proxy) & live-TV channel API |
 | **Siphon-Zone-Novels-Backend** | ASP.NET Core 9, C#, Dapper | Novel catalog & reader API |
 | **Siphon-Zone-Data/Siphon-Zone-Manga** | NestJS, BullMQ, Playwright, Sharp | Data fetch, dedupes, and stores manga chapters |
 | **Siphon-Zone-Data/Siphon-Zone-Novel** | Go, Asynq, Colly | Data fetch and stores novel chapters |
